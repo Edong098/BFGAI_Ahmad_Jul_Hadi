@@ -1,0 +1,11 @@
+torch>=2.0.0
+numpy
+matplotlib
+pillow
+diffusers>=0.25.0
+transformers>=4.35.0
+accelerate
+safetensors
+streamlit
+pyngrok
+streamlit-drawable-canvas==0.8.0
